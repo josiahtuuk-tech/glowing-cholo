@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Horror Portal • Unblocked Nightmares</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    :root {
+      --bg: #0a0a0f;
+      --card-bg: #111118;
+      --text: #e0e0ff;
+      --accent: #7c3aed;     /* purple neon */
+      --accent-glow: #a78bfa;
+      --border: #2a2a3f;
+      --header-bg: #000011;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    header {
+      background: var(--header-bg);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1rem 1.5rem;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, var(--accent), var(--accent-glow));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.5rem;
+      text-shadow: 0 0 20px rgba(124,58,237,0.4);
+    }
+    .tagline {
+      font-size: 1.3rem;
+      color: #a0a0cc;
+      margin-bottom: 1rem;
+    }
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 1.8rem;
+    }
+    .game-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    }
+    .game-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(124,58,237,0.25);
+      border-color: var(--accent);
+    }
+    .card-header {
+      padding: 1.2rem;
+      background: linear-gradient(to right, #1a1a2e, #0f0f1f);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .portal-icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 0 25px rgba(124,58,237,0.6), inset 0 0 12px rgba(255,255,255,0.15);
+      animation: spinGlow 12s linear infinite;
+      flex-shrink: 0;
+    }
+    .portal-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @keyframes spinGlow {
+      to { transform: rotate(360deg); }
+    }
+    .card-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--accent-glow);
+    }
+    .card-body {
+      padding: 1.2rem;
+    }
+    .preview {
+      width: 100%;
+      height: 240px;
+      background: #000;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 1rem;
+      position: relative;
+    }
+    .preview iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .description {
+      font-size: 0.95rem;
+      color: #b0b0d0;
+      margin-bottom: 1rem;
+    }
+    .play-btn {
+      display: inline-block;
+      padding: 0.8rem 1.6rem;
+      background: var(--accent);
+      color: white;
+      font-weight: bold;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: all 0.3s;
+      box-shadow: 0 4px 15px rgba(124,58,237,0.4);
+    }
+    .play-btn:hover {
+      background: var(--accent-glow);
+      transform: scale(1.05);
+      box-shadow: 0 8px 25px rgba(167,139,250,0.6);
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #707090;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 2.5rem; }
+      .container { grid-template-columns: 1fr; padding: 1rem; }
+      .preview { height: 200px; }
+      .portal-icon { width: 60px; height: 60px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Horror Portal</h1>
+    <div class="tagline">Unblocked Nightmares • Play Anywhere, Anytime • North Canton 2026</div>
+  </header>
+
+  <div class="container">
+
+    <div class="game-card">
+      <div class="card-header">
+        <div class="portal-icon">
+          <img src="https://www.gbhbl.com/wp-content/uploads/2019/10/Granny-Chapter-2-Pic-1.jpg" alt="Granny horror game cover">
+        </div>
+        <div class="card-title">Granny</div>
+      </div>
+      <div class="card-body">
+        <div class="preview"><iframe src="https://grannyfree.io/" allowfullscreen></iframe></div>
+        <div class="description">Escape the creepy house before Granny finds you. Classic survival horror.</div>
+        <a href="https://grannyfree.io/" class="play-btn" target="_blank">Play Now</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-header">
+        <div class="portal-icon">
+          <img src="https://img.itch.zone/aW1nLzE0NjIyNDk0LnBuZw==/original/iTohTc.png" alt="Buckshot Roulette cover art">
+        </div>
+        <div class="card-title">Buckshot Roulette</div>
+      </div>
+      <div class="card-body">
+        <div class="preview"><iframe src="https://kbhgames.com/game/buckshot-roulette" allowfullscreen></iframe></div>
+        <div class="description">High-stakes shotgun roulette against a demon dealer. Pure tension.</div>
+        <a href="https://kbhgames.com/game/buckshot-roulette" class="play-btn" target="_blank">Play Now</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-header">
+        <div class="portal-icon">
+          <img src="https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/d/da/FNaF1.jpg/revision/latest?cb=20230410020858" alt="Five Nights at Freddy's 1 official icon">
+        </div>
+        <div class="card-title">Five Nights at Freddy's</div>
+      </div>
+      <div class="card-body">
+        <div class="preview"><iframe src="https://now.gg/play/five-nights-at-freddys.html" allowfullscreen></iframe></div>
+        <div class="description">Survive the night shift with killer animatronics watching you.</div>
+        <a href="https://now.gg/play/five-nights-at-freddys.html" class="play-btn" target="_blank">Play Now</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-header">
+        <div class="portal-icon">
+          <img src="https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000008271/9879aa273de69f7e915daaeacad6b871caf2221f4638288f654ae015cbb99497" alt="Eyes The Horror Game cover">
+        </div>
+        <div class="card-title">Eyes: The Horror Game</div>
+      </div>
+      <div class="card-body">
+        <div class="preview"><iframe src="https://now.gg/play/eyes-the-horror-game.html" allowfullscreen></iframe></div>
+        <div class="description">Collect bags of eyes while avoiding Krasue and Charlie in the dark.</div>
+        <a href="https://now.gg/play/eyes-the-horror-game.html" class="play-btn" target="_blank">Play Now</a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    Made with ♥ by Josiah • North Canton, Ohio • February 2026 • Real game art portals for max immersion • All browser-based & unblocked-friendly
+  </footer>
+
+</body>
+</html>
